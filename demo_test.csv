@@ -1,0 +1,11 @@
+id,city,gender,age,income
+1,Saint-Petersburg,M,,32000
+2,Moscow,M,,52000
+3,Berlin,F,23.0,58000
+4,Paris,F,41.0,66000
+5,Paris,F,,61000
+6,Moscow,F,28.0,74000
+7,Moscow,M,22.0,76000
+8,Kazan,F,,51000
+9,Berlin,M,49.0,62000
+10,Saint-Petersburg,M,21.0,61000

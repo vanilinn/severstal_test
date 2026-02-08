@@ -1,0 +1,11 @@
+id,city,gender,age,income,target
+1,Moscow,M,25.0,50000,False
+2,Kazan,F,32.0,62000,True
+3,Saint-Petersburg,F,,58000,False
+4,Paris,M,45.0,72000,True
+5,Paris,F,,69000,True
+6,Berlin,M,38.0,64000,False
+7,Moscow,M,29.0,56000,False
+8,Kazan,F,,71000,True
+9,Berlin,M,41.0,68000,True
+10,Saint-Petersburg,F,36.0,60000,False
